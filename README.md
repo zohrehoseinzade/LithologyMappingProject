@@ -42,4 +42,4 @@ Model performance was evaluated using:
 The findings indicate that deep learning and spatial patch-based approaches have a decisive advantage over classic pixel-based methods in lithology mapping and can fundamentally revolutionize the automation of geological mapping.
 
 ---
-Keywords: Remote Sensing, Lithology Mapping, Sentinel-2, Machine Learning, Deep Learning, Spatial-Spectral Features*
+*Keywords: Remote Sensing, Lithology Mapping, Sentinel-2, Machine Learning, Deep Learning, Spatial-Spectral Features*
